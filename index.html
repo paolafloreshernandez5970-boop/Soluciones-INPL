@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluciones Integrales para Laboratorio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo Soluciones Integrales">
+    </header>
+
+    <nav>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('productos')">Catálogo</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('contacto')">Ubicación</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('carrito-seccion')" class="nav-carrito">🛒 Ver Carrito</a>
+    </nav>
+
+    <main>
+        <section id="inicio" class="seccion-contenido">
+            <div class="hero-inicio">
+                <h1>Bienvenido a Soluciones Integrales para Laboratorio</h1>
+                <p class="subtitulo-hero">Tu aliado estratégico en suministros científicos en Puebla y Cholula.</p>
+            </div>
+            <div class="contenedor-mision-vision">
+                <div class="tarjeta-info bloque-mision">
+                    <div class="icono-grande">🚀</div>
+                    <h2>Misión</h2>
+                    <p>Proveer soluciones de alta calidad en equipos y reactivos, impulsando el desarrollo científico con servicio personalizado.</p>
+                </div>
+                <div class="tarjeta-info bloque-vision">
+                    <div class="icono-grande">👁️</div>
+                    <h2>Visión</h2>
+                    <p>Ser la comercializadora líder y más confiable en el sector de laboratorios a nivel regional para el 2030.</p>
+                </div>
+            </div>
+
+            <div class="seccion-valores">
+                <h2 class="titulo-valores">Nuestros Valores Fundamentales</h2>
+
+                <div class="contenedor-valores-grid">
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">⚖️</div>
+                        <h3>Integridad</h3>
+                        <p>Actuamos con honestidad y transparencia en cada proceso.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">💡</div>
+                        <h3>Innovación</h3>
+                        <p>Buscamos constantemente las mejores soluciones tecnológicas.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">🤝</div>
+                        <h3>Compromiso</h3>
+                        <p>Dedicación total al éxito y necesidades de nuestros clientes.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">🔬</div>
+                        <h3>Calidad Científica</h3>
+                        <p>Garantizamos productos que cumplen los más altos estándares.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="seccion-contenido" style="display: none;">
+            <div class="titulo-catalogo">
+                <h2>Nuestro Catálogo</h2>
+                <p>Selecciona una categoría para añadir productos a tu carrito:</p>
+            </div>
+            <div class="contenedor-productos">
+                <div class="tarjeta" onclick="mostrarDetalle('detalle-reactivos')">
+                    <img src="reactivos.jpg" alt="Reactivos">
+                    <h3>Reactivos</h3>
+                    <p>Click para ver lista</p>
+                </div>
+                <div class="tarjeta" onclick="mostrarDetalle('detalle-vidrieria')">
+                    <img src="vidrieria.jpg" alt="Vidriería">
+                    <h3>Vidriería</h3>
+                    <p>Click para ver lista</p>
+                </div>
+                <div class="tarjeta" onclick="mostrarDetalle('detalle-equipos')">
+                    <img src="equipos.jpg" alt="Equipos">
+                    <h3>Equipos e Instrumentos</h3>
+                    <p>Click para ver lista</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="detalle-reactivos" class="seccion-detalle" style="display: none;">
+            <button class="btn-cerrar" onclick="mostrarSeccion('productos')">✖ Volver</button>
+            <h2>Catálogo de Reactivos</h2>
+            <table>
+                <thead><tr><th>Producto</th><th>Precio</th><th>Acción</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>Alcohol Isopropílico (1L)</td>
+                        <td>$180.00</td>
+                        <td>
+                            <div class="controles-cantidad-tabla">
+                                <button onclick="cambiarCantidadTabla('Alcohol Isopropílico', 180, -1)">-</button>
+                                <span id="cant-Alcohol Isopropílico">0</span>
+                                <button onclick="cambiarCantidadTabla('Alcohol Isopropílico', 180, 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="detalle-vidrieria" class="seccion-detalle" style="display: none;">
+            <button class="btn-cerrar" onclick="mostrarSeccion('productos')">✖ Volver</button>
+            <h2>Catálogo de Vidriería</h2>
+            <table>
+                <thead><tr><th>Producto</th><th>Precio</th><th>Acción</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>Matraz Erlenmeyer</td>
+                        <td>$1.00</td>
+                        <td>
+                            <div class="controles-cantidad-tabla">
+                                <button onclick="cambiarCantidadTabla('Matraz Erlenmeyer', 150, -1)">-</button>
+                                <span id="cant-Matraz Erlenmeyer">0</span>
+                                <button onclick="cambiarCantidadTabla('Matraz Erlenmeyer', 150, 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="detalle-equipos" class="seccion-detalle" style="display: none;">
+            <button class="btn-cerrar" onclick="mostrarSeccion('productos')">✖ Volver</button>
+            <h2>Catálogo de Equipos e Instrumentos</h2>
+            <table>
+                <thead><tr><th>Producto</th><th>Precio</th><th>Acción</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>Microscopio Binocular</td>
+                        <td>$31,000.00</td>
+                        <td>
+                            <div class="controles-cantidad-tabla">
+                                <button onclick="cambiarCantidadTabla('Microscopio Binocular', 31000, -1)">-</button>
+                                <span id="cant-Microscopio Binocular">0</span>
+                                <button onclick="cambiarCantidadTabla('Microscopio Binocular', 31000, 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="carrito-seccion" class="seccion-contenido" style="display: none;">
+            <h2>🛒 Tu Pedido</h2>
+            <div id="lista-carrito"></div>
+            <div class="total-contenedor">
+                <h3>Total a Pagar: $<span id="monto-total">0.00</span></h3>
+            </div>
+            <div class="datos-envio">
+                <input type="text" id="nombre-cliente" placeholder="Nombre o Razón Social">
+                <select id="forma-pago" onchange="gestionarCamposEnvio()">
+                    <option value="Transferencia SPEI">Transferencia SPEI</option>
+                    <option value="Efectivo contra entrega">Efectivo contra entrega</option>
+                    <option value="Pagar con tarjeta">Pagar con tarjeta</option>
+                </select>
+                <div id="contenedor-tarjeta" style="display: none; border: 1px solid #009ee3; padding: 20px; border-radius: 8px; margin-top: 15px; background: #f8f9fa;">
+                    <h4 style="color: #009ee3; margin-bottom: 15px;">💳 Pago Seguro con Mercado Pago</h4>
+
+                    <div id="walletWidget"></div>
+
+                    <p style="font-size: 0.7em; color: #888; margin-top: 15px;">
+                        🔒 Protegido por Mercado Pago.
+                    </p>
+                </div>
+                <div id="contenedor-direccion">
+                    <input type="text" id="direccion-envio" placeholder="Dirección completa">
+                </div>
+            </div>
+            <button class="btn-whatsapp" onclick="enviarPedidoWhatsApp()">✅ Confirmar Pedido</button>
+        </section>
+
+        <section id="contacto" class="seccion-contenido" style="display: none;">
+            <h2 style="text-align: center;">📍 Ubicación</h2>
+            <p style="text-align: center;">San Andrés Cholula, Puebla.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

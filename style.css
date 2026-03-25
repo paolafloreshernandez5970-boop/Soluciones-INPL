@@ -1,0 +1,392 @@
+﻿body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    color: #333;
+    
+    /* Fondo con patrón de puntos sutil */
+    background-color: #f4f7f6; 
+    background-image: radial-gradient(#d1d1d1 1.5px, transparent 1.5px);
+    background-size: 25px 25px; /* Tamaño de la cuadrícula de puntos */
+}
+
+/* Ajuste para la sección de inicio */
+#inicio {
+    background-color: transparent !important;
+    padding: 60px 20px;
+
+}
+
+header {
+    background: white;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+    header img {
+        max-width: 250px;
+    }
+
+nav {
+    background: #00a8e8;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 0 10px;
+        font-size: 15px;
+    }
+
+.nav-carrito {
+    background: white !important;
+    color: #00a8e8 !important;
+    padding: 6px 15px;
+    border-radius: 5px;
+}
+
+.seccion-contenido, .seccion-detalle {
+    padding: 30px 5%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contenedor-grid, .contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Tarjetas */
+.tarjeta, .bloque-info {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 260px;
+    text-align: center;
+    border-top: 4px solid #00a8e8;
+}
+
+    .tarjeta img {
+        width: 100%;
+        height: 140px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+/* Tablas Profesionales */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #0055a4;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    border-bottom: 1px solid #eee;
+    padding: 12px;
+}
+
+.btn-add {
+    background: #00a8e8;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Estilos Carrito Modificado */
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border-left: 4px solid #00a8e8;
+}
+
+.total-contenedor {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: right;
+    margin: 20px 0;
+    border: 1px solid #bbdefb;
+}
+
+.datos-envio {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+    .datos-envio h3 {
+        color: #0055a4;
+        margin-bottom: 15px;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 5px;
+    }
+
+    .datos-envio input, .datos-envio select {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        box-sizing: border-box;
+        font-size: 15px;
+    }
+
+/* Botones Acción */
+.btn-whatsapp {
+    background: #25d366;
+    color: white;
+    border: none;
+    padding: 16px;
+    width: 100%;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+    .btn-whatsapp:hover {
+        background: #1eb954;
+        transform: translateY(-2px);
+    }
+
+.btn-cerrar {
+    background: #ff5e5e;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    float: right;
+    font-weight: bold;
+}
+/* --- ESTILOS DE LA SECCIÓN INICIO (Recreación de la imagen) --- */
+
+#inicio {
+    background-color: #f0f4f8; /* Un fondo gris muy claro para contrastar con las tarjetas blancas */
+    padding: 60px 20px;
+}
+
+/* Hero / Encabezado */
+.hero-inicio {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+    .hero-inicio h1 {
+        color: #0055a4; /* Azul corporativo */
+        font-size: 2rem;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+.subtitulo-hero {
+    color: #546e7a; /* Un gris azulado suave */
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* Contenedor Misión y Visión (2 tarjetas grandes) */
+.contenedor-mision-vision {
+    display: flex;
+    gap: 30px; /* Espacio entre las tarjetas */
+    max-width: 1200px;
+    margin: 0 auto 80px auto; /* Centrado y margen inferior */
+    justify-content: center;
+}
+
+.tarjeta-info {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 50px 40px;
+    flex: 1; /* Distribución equitativa del ancho */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Sombra suave y difuminada */
+    border: 1px solid #e1e8ed; /* Borde muy sutil */
+    max-width: 550px;
+}
+
+.icono-grande {
+    font-size: 2rem; /* Íconos grandes */
+    margin-bottom: 20px;
+}
+
+.tarjeta-info h2 {
+    color: #1a2a3a;
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+}
+
+.tarjeta-info p {
+    color: #546e7a;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* Sección de Valores (Grid de 4 tarjetas) */
+.seccion-valores {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulo-valores {
+    text-align: center;
+    color: #1a2a3a;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+.contenedor-valores-grid {
+    display: grid;
+    /* Forzamos 3 columnas del mismo tamaño */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-items: center;
+}
+
+/* Regla para mover la cuarta tarjeta */
+.tarjeta-valor:nth-child(4) {
+    /* Le decimos que se ubique en la segunda columna de la siguiente fila */
+    grid-column: 2;
+}
+
+/* Responsive: En celulares volvemos a una sola columna */
+@media (max-width: 768px) {
+    .contenedor-valores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-valor:nth-child(4) {
+        grid-column: auto;
+    }
+
+}
+
+.tarjeta-valor {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center; /* Centra el texto interno */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e1e8ed;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%; /* Asegura que ocupen su espacio asignado */
+    max-width: 280px; /* Evita que se estiren de más */
+}
+/* 2. Estilos para el selector < 0 > en el catálogo */
+.controles-cantidad-tabla {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    background: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    gap: 12px;
+}
+
+.btn-qty-mini {
+    background: transparent;
+    color: #00a8e8;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.controles-cantidad-tabla span {
+    font-weight: bold;
+    min-width: 15px;
+    text-align: center;
+}
+    /* Efecto sutil al pasar el mouse */
+    .tarjeta-valor:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    }
+
+.icono-valor {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.tarjeta-valor h3 {
+    color: #1a2a3a;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.tarjeta-valor p {
+    color: #546e7a;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* --- RESPONSIVE / ADAPTACIÓN A MÓVILES --- */
+@media (max-width: 768px) {
+    .contenedor-mision-vision {
+        flex-direction: column; /* Apilar Misión y Visión en vertical */
+        align-items: center;
+    }
+
+    .hero-inicio h1 {
+        font-size: 2.2rem;
+    }
+}
+/* Centrar Calidad Científica bajo Innovación */
+.contenedor-valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta-valor:nth-child(4) {
+    grid-column: 2; /* Se alinea justo debajo de la del centro */
+}
+
+/* Estilo para los botones de cantidad < 0 > en el carrito */
+.btn-qty {
+    background-color: #0055a4;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Diseño del campo de Stripe */
+#card-element {
+    transition: box-shadow 0.3s ease;
+}
+
+#card-element--focus {
+    box-shadow: 0 1px 3px 0 #cfd7df;
+}
